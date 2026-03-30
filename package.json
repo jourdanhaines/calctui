@@ -1,0 +1,33 @@
+{
+    "name": "calctui",
+    "version": "0.1.0",
+    "description": "A comprehensive terminal calculator TUI for developers",
+    "type": "module",
+    "bin": {
+        "calctui": "./bin/calctui.js"
+    },
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsc && bun bin/calctui.js",
+        "start": "bun bin/calctui.js",
+        "test": "vitest run",
+        "release": "sh scripts/build.sh"
+    },
+    "keywords": ["calculator", "tui", "terminal", "math", "converter"],
+    "license": "MIT",
+    "dependencies": {
+        "ink": "^6.0.0",
+        "@inkjs/ui": "^2.0.0",
+        "react": "^19.0.0",
+        "zustand": "^5.0.0",
+        "nanoid": "^5.0.0",
+        "chalk": "^5.3.0"
+    },
+    "devDependencies": {
+        "typescript": "^5.7.0",
+        "@types/react": "^19.0.0",
+        "@types/node": "^22.0.0",
+        "vitest": "^3.0.0",
+        "ink-testing-library": "^4.0.0"
+    }
+}
